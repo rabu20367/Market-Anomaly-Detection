@@ -1,0 +1,54 @@
+# Git attributes for Market Anomaly Detection System
+# Author: Hasibur Rashid <atm.hasibur.rashid20367@gmail.com>
+
+# Python files
+*.py text eol=lf
+*.pyw text eol=lf
+
+# Data files
+*.csv text eol=lf
+*.json text eol=lf
+*.pkl binary
+*.joblib binary
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+
+# Configuration
+*.ini text eol=lf
+*.cfg text eol=lf
+*.conf text eol=lf
+
+# Logs
+*.log text eol=lf
+
+# Binary files
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+
+# Archives
+*.zip binary
+*.tar binary
+*.gz binary
+*.rar binary
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg text eol=lf
+
+# IDE files
+.vscode/ text eol=lf
+.idea/ text eol=lf
+*.swp text eol=lf
+*.swo text eol=lf
+
+# OS files
+.DS_Store binary
+Thumbs.db binary
